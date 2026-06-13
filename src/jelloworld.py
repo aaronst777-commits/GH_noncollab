@@ -1,4 +1,7 @@
+def jello_world(city):
+    print(f"Jelloworld from {city}!")
+
 def main():
-    print("Jelloworld")
+    jello_world("NYC")
 
 main()
